@@ -22,8 +22,8 @@ const {width, height} = Dimensions.get('window');
 // Main Login Component
 // ------------------------------
 const Login = () => {
-  const [username, setUsername] = useState('');
-  const [password, setPassword] = useState('');
+  const [username, setUsername] = useState('asif.attar@caryanam.in');
+  const [password, setPassword] = useState('Pass@123');
   const [loading, setLoading] = useState(false);
  
   const navigation = useNavigation<any>();
